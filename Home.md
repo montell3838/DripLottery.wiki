@@ -1,4 +1,4 @@
-# Welcome to the DripLottery wiki!
+# Welcome to the Drip Lottery wiki!
 
 
 
